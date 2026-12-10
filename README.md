@@ -1,10 +1,10 @@
-# 3D_SLAMer
+# slam_ros
 
 X650-based aerial development platform: continuous stereo-inertial odometry for PX4, synchronized
 RGB/IMU recording, and a post-flight **metric textured mesh** you can navigate and measure.
 Gaussian splats are an optional appearance product.
 
-The blueprint is [`docs/3D_SLAMer_TechnicalPlan.md`](docs/3D_SLAMer_TechnicalPlan.md).
+The blueprint is [`docs/slam_ros_TechnicalPlan.md`](docs/slam_ros_TechnicalPlan.md).
 Progress is tracked in [`docs/milestones.md`](docs/milestones.md).
 
 **Status:** scaffold only. Nothing has been built or tested yet. Starting point: M0 (dependency lock).
@@ -47,8 +47,8 @@ Progress is tracked in [`docs/milestones.md`](docs/milestones.md).
 Assumes Ubuntu 22.04 / JetPack 6 with ROS 2 Humble. Confirm and pin during M0.
 
 ```bash
-git clone git@github.com:GoJian/3D_SLAMer.git
-cd 3D_SLAMer
+git clone git@github.com:GoJian/slam_ros.git
+cd slam_ros
 source /opt/ros/humble/setup.bash
 sudo apt install python3-vcstool python3-colcon-common-extensions python3-rosdep
 scripts/bootstrap.sh            # vcs import + rosdep + colcon build

@@ -10,4 +10,4 @@
 
 Each launch configuration should be reproducible from a recording.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

@@ -10,4 +10,4 @@
 
 nvblox / isaac_ros_nvblox are external (see `dependencies.repos`). Aerial planning needs 3D queries, not only a 2D costmap. Must keep running if Gaussian mapping is disabled or crashes.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

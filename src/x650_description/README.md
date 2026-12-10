@@ -10,4 +10,4 @@
 
 Transforms are loaded from versioned calibration files in `calibration/`, never hand-typed. Notation: `T_A_B` maps coordinates from B into A.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

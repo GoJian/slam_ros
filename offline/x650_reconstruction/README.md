@@ -8,4 +8,4 @@ Offline workstation tool. Lives outside the ROS workspace and uses its own envir
 
 **Main output:** Metric mesh, point cloud, reconstruction manifest.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

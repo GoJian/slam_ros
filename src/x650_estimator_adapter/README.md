@@ -10,4 +10,4 @@
 
 One authoritative pose producer per output stream. Loop-closure jumps go into `map -> odom`, never into continuous local odometry.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

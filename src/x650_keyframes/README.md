@@ -10,4 +10,4 @@
 
 Bundles follow `config/schemas/keyframe_bundle.schema.json`. Events reference persisted files; do not send full-resolution images in high-rate custom messages.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

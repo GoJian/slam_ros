@@ -4,7 +4,7 @@ Guidance for Claude Code working in this repository.
 
 ## Source of truth
 
-- `docs/3D_SLAMer_TechnicalPlan.md` is the blueprint. `docs/milestones.md` tracks progress.
+- `docs/slam_ros_TechnicalPlan.md` is the blueprint. `docs/milestones.md` tracks progress.
 - Work in milestone order (M0 -> M9). Do not start Gaussian work (M9) before the mesh product passes validation.
 - Record significant choices in `docs/decisions/` and tick checklist items in `docs/milestones.md`.
 

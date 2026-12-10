@@ -8,4 +8,4 @@ Offline workstation tool. Lives outside the ROS workspace and uses its own envir
 
 **Main output:** `model/` package: GLB, reference mesh, point cloud, quality report (see `config/schemas/model_manifest.schema.json`).
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

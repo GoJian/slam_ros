@@ -12,4 +12,4 @@ Offline workstation tool. Lives outside the ROS workspace and uses its own envir
 
 Technology stack (desktop vs web/three.js, etc.) is not yet chosen. Picking must use the versioned reference mesh, not the display LOD. Walk-mode collision is a viewer convenience only.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

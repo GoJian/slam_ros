@@ -10,4 +10,4 @@
 
 Manifests follow `config/schemas/session_manifest.schema.json`. Size storage from measured sustained throughput (plan section 10). Preserve original acquisition time in recordings.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

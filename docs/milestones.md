@@ -1,6 +1,6 @@
 # Milestones and checklists
 
-Source of truth: [`3D_SLAMer_TechnicalPlan.md`](3D_SLAMer_TechnicalPlan.md) section 11. Tick items as they land.
+Source of truth: [`slam_ros_TechnicalPlan.md`](slam_ros_TechnicalPlan.md) section 11. Tick items as they land.
 Start M0–M2 without waiting for Gaussian work. Every experiment must be reproducible from the same recordings.
 
 ## First implementation sprint

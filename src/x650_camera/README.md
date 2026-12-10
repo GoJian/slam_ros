@@ -10,4 +10,4 @@
 
 External dependency: ZED SDK + ZED Link GMSL2 driver (not available via rosdep; pin in `config/dependencies.lock.yaml`). Keep acquisition timestamps, clock domain, sequence numbers and exposure metadata. Raw and rectified images use distinct topics. Never undistort twice.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.

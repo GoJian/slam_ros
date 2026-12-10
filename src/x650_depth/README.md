@@ -10,4 +10,4 @@
 
 Record the vendor confidence scale and the conversion policy. Invalid depth must never clear obstacles.
 
-See `docs/3D_SLAMer_TechnicalPlan.md` sections 6 and 11.
+See `docs/slam_ros_TechnicalPlan.md` sections 6 and 11.
